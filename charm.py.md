@@ -1,6 +1,4 @@
-This page is the entry point for the charm's developer documentation.
-
-It contains functions for its basic operation, including its major hooks and file management. This file can be found at [src/charm.py](/src/charm.py).
+The [`charm.py`](/src/charm.py) file is the entry point for the charm. It contains functions for its basic operation, including its major hooks and file management. 
 
 ## Event Flow
 

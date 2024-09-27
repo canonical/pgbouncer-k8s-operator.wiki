@@ -1,5 +1,5 @@
 # PgBouncer K8s developer documentation
-* **Event flow and hooks**
+* **Events and hooks**
   * [`charm.py`][charm.py]
     * Event flowcharts
       * Charm startup

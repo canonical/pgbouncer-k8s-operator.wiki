@@ -1,5 +1,3 @@
-# pgb-peers Relation Reference Documentation
-
 This reference documentation details the implementation of the `pgb-peers` peer relation. This is the peer relation for pgbouncer, used to share user and config information from the leader unit to the follower units. The file implementing these relations can be found here: [src/relations/peers.py](../../../src/relations/peers.py).
 
 ## Expected Interface
